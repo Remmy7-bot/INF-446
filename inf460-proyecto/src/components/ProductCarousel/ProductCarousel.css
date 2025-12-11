@@ -1,0 +1,89 @@
+/* src/components/ProductCarousel/ProductCarousel.css */
+
+.product-carousel-section {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 10px;
+}
+
+.carousel-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #FF9900;
+    color: white;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.carousel-title {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.header-link-arrow {
+    position: absolute;
+    right: 20px;
+    font-size: 1.8em;
+    color: white;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.header-link-arrow:hover {
+    color: #333;
+}
+
+.carousel-wrapper {
+    position: relative;
+    overflow: hidden;
+    padding: 0 40px;
+}
+
+.carousel-container {
+    display: flex;
+    width: max-content; 
+    transition: transform 0.3s ease-in-out;
+}
+
+.carousel-container > * { 
+    flex-shrink: 0;
+    width: 280px; 
+    margin-right: 20px;
+}
+
+.carousel-nav-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.carousel-nav-button:hover:not(:disabled) {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.carousel-nav-button:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+.carousel-nav-button.prev {
+    left: 0;
+}
+
+.carousel-nav-button.next {
+    right: 0;
+}

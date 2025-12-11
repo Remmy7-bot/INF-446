@@ -1,0 +1,128 @@
+.main-header {
+    position: sticky;
+    top: 0; 
+    z-index: 1000; 
+    width: 100%;
+    background-color: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.header-top-bar {
+    background-color: #000;
+    color: #fff;
+    font-size: 0.8em;
+}
+
+.top-bar-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 0;
+}
+
+.top-bar-social a, .top-bar-contact a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+.header-main-bar {
+    padding: 15px 0;
+    background-color: #FF9900;
+}
+
+.main-bar-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-text {
+    font-size: 2.5em;
+    font-weight: 900;
+    color: #000;
+    text-decoration: none;
+}
+
+.search-bar {
+    display: flex;
+    background-color: #fff;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.search-bar input {
+    padding: 8px 15px;
+    border: none;
+    outline: none;
+    flex-grow: 1;
+}
+
+.search-button {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+
+.header-nav-main {
+    background-color: #000;
+}
+
+.nav-main-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header-nav-main a {
+    color: #fff;
+    text-decoration: none;
+    padding: 15px 20px;
+    font-size: 0.9em;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.header-nav-main a:hover,
+.header-nav-main a.active {
+    background-color: #333;
+}
+
+.header-nav-main .contact-btn {
+    background-color: #FF9900;
+    color: #000;
+    padding: 15px 30px;
+}
+
+.header-nav-main .contact-btn:hover {
+    background-color: #cc7a00; 
+}
+
+
+@media (max-width: 992px) {
+    .header-top-bar {
+        display: none;
+    }
+
+    .header-main-bar {
+        padding: 10px 15px;
+    }
+
+    .main-bar-content {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .search-bar {
+        width: 100%;
+        max-width: 400px; 
+    }
+
+    .header-nav-main {
+        display: none; 
+    }
+
+}
